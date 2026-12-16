@@ -1,0 +1,29 @@
+# 구범회 트레이너 개인 허브 페이지 (https://qjaghl12-ui.github.io/)
+# 2026-12-16
+
+User-agent: *
+Allow: /
+
+# AI 검색·생성형 검색 크롤러 명시 허용 (ChatGPT, Gemini, Perplexity)
+User-agent: GPTBot
+Allow: /
+
+User-agent: OAI-SearchBot
+Allow: /
+
+User-agent: ChatGPT-User
+Allow: /
+
+User-agent: Google-Extended
+Allow: /
+
+User-agent: PerplexityBot
+Allow: /
+
+User-agent: Googlebot
+Allow: /
+
+User-agent: Bingbot
+Allow: /
+
+Sitemap: https://qjaghl12-ui.github.io/sitemap.xml
